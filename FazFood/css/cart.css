@@ -1,0 +1,167 @@
+.cartt .cartd {
+  width: 100%;
+  height: 45vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url("https://demo2.wpopal.com/fazfood/wp-content/uploads/2023/10/global-bc.jpg");
+  position: relative;
+}
+.cartt .cartd .carts {
+  width: 100%;
+  height: 45vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  color: white;
+  font-family: "Barlow Condensed", sans-serif;
+  text-align: center;
+  position: absolute;
+}
+.cartt .carts h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 60px 0 0;
+  font-size: 100px;
+  font-weight: bold;
+}
+.cartt .carts p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  font-weight: 400;
+  margin: 15px;
+}
+.cartt .carts p a {
+  text-decoration: none;
+  color: white;
+}
+.cartt .carts p a:hover {
+  color: rgb(5, 100, 51);
+}
+.cartt .carts i {
+  font-size: 10px;
+  padding: 5px 5px 0 5px;
+}
+
+.tablc {
+  padding: 2% 0 0 0;
+}
+.tablc .title-table {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(201, 153, 248);
+  padding: 10px 0;
+}
+.tablc .title-table li {
+  list-style-type: none;
+  display: flex;
+  font-size: 25px;
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: bold;
+}
+.dark .title-table {
+  color: white;
+  background-color: rgb(72, 72, 72);
+}
+.tablc .container {
+  width: 90%;
+  height: auto;
+}
+
+.tablc table {
+  background: none;
+}
+
+/* .dark .tablc thead tr th {
+  background-color: rgb(53, 53, 53);
+  color: white;
+
+} */
+.tablc .cart-clear:hover {
+  background-color: rgb(5, 100, 51);
+}
+.h-cart h1 {
+  background: none;
+}
+.dark .h-cart h1 {
+  color: white;
+}
+.cart-hs .title-h {
+  background: none;
+}
+.cart-hs {
+  border-bottom: 1px solid;
+}
+.cart-hs .price-h {
+  background: none;
+}
+.cart-hs .quant {
+  background-color: transparent;
+}
+.cart-hs .quant .qnt {
+  background-color: transparent;
+  font-size: 25px;
+}
+.cart-hs .img-container {
+  background-color: transparent;
+}
+.tablc .gosh a {
+  text-decoration: none;
+  color: white;
+}
+.tablc .gosh {
+  background-color: rebeccapurple;
+  display: block;
+  margin: 10px 0;
+}
+.dark .cart-hs {
+  color: white;
+}
+.dark .cart-hs .price-h {
+  color: white;
+}
+.dark .cart-hs .title-h {
+  color: white;
+}
+@media only screen and (max-width: 768px) {
+  .cart-hs .title-h h4 {
+    font-size: 15px;
+  }
+  .cart-hs .price-h h4 {
+    font-size: 15px;
+  }
+  .cart-hs .quant .qnt {
+    font-size: 15px;
+  }
+  .tablc .title-table {
+    display: flex;
+    gap: 55px;
+  }
+  .tablc .title-table li {
+    font-size: 10px;
+    left: 300px;
+ 
+
+
+  }
+  /* .tablc .title-table li:nth-child(2){
+    padding-left: ;
+  } */
+ 
+  .tablc button {
+    width: 130px;
+    height: 40px;
+    font-size: 15px;
+    border-radius: 5px;
+  }
+  .cartt .cartd .carts h1 {
+    font-size: 40px;
+  }
+  .cartt .cartd .carts p {
+    font-size: 15px;
+  }
+  .h-cart h1 {
+    font-size: 30px;
+  }
+}

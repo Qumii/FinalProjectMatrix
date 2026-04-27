@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu - Fazfood</title>
+    <link rel="shortcut icon" href="../images/burgers.png" type="image/x-icon">
+    <link
+      rel="stylesheet"
+      href="../bootstrap-5.3.2-dist/bootstrap-5.3.2-dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/contact.css" />
+    <link rel="stylesheet" href="../css/menu.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@200;300;400;500&family=Black+And+White+Picture&family=Heebo:wght@300;400;500&family=Hind+Madurai:wght@300;400;500;600&family=Jost&family=Merienda:wght@300;400;500&family=Merriweather+Sans:wght@600&family=Montserrat:wght@200;300;400;500&family=Nova+Mono&family=Ribeye+Marrow&family=Roboto&family=Teko:wght@300;400;500&family=Varela+Round&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="mode" class="light">
+    <header>
+      <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"
+            ><img
+              src="https://demo2.wpopal.com/fazfood/wp-content/uploads/2023/10/logo.svg"
+              alt=""
+          /></a>
+          <button
+            class="navbar-toggler my-4"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-2">
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link lang "
+                  href="/pages/index.html"
+                  role="button"
+                  aria-expanded="false"
+                >
+                  HOME
+                </a>
+               
+              </li>
+              <li class="nav-item">
+                <a class="nav-link lang active" href="/pages/menu.html">MENU</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link lang dropdown-toggle"
+                  href="/pages/pages.html"
+                  role="button"
+                  aria-expanded="false"
+                  data-bs-toggle="dropdown"
+
+                >
+                  PAGES
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item lang" href="/pages/about.html">About Us</a></li>
+                  <li><a class="dropdown-item lang" href="/pages/ourt.html">Our Teams</a></li>
+                  <li><a class="dropdown-item lang" href="/pages/reservation.html">Reservation</a></li>
+
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link lang "
+                  href="/pages/shop.html"
+                  role="button"
+                  aria-expanded="false"
+                >
+                  SHOP
+                </a>
+               
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link lang "
+                  href="/pages/blog.html"
+                  role="button"
+                  aria-expanded="false"
+                >
+                  BLOG
+                </a>
+               
+              </li>
+              <li class="nav-item">
+                <a class="nav-link lang" href="/pages/contact.html">CONTACT US</a>
+              </li>
+            </ul>
+            <form class="d-flex" style="gap: 0 10px">
+              <button id="menu-lang" class="btn btn-outline-success">Az</button>
+              <button id="btn-dark"><i class="fa-solid fa-moon"></i></button>
+
+
+              <button class="loginn btn btn-outline-success">
+                <a href="/pages/login.html" class="lang"><i class="fa-regular fa-user"></i> LOGIN</a>
+              </button>
+
+
+              <button class="rgs btn btn-success">
+                <a href="/pages/register.html" class="lang"><i class="fa-regular fa-user"></i> REGISTER</a>
+              </button>
+
+
+              <!-- <button class="loginn btn btn-outline-success">
+                <a href="/pages/login.html"><i class="fa-regular fa-user"></i> LOGIN</a>
+              </button>
+
+
+              <button class="rgs btn btn-success">
+                <a href="/pages/register.html"><i class="fa-regular fa-user"></i> REGISTER</a>
+              </button> -->
+
+
+              <button class="btn btn-outline-success lang" type="submit">
+                Search
+              </button>
+              <button class="btn btn-danger lang" type="submit" style="height: 50px;">
+                <a href="/pages/reservation.html"> <i class="fa-solid fa-motorcycle"></i> ORDER NOW</a>
+              </button>
+              <button type="button" class="cart-btn btn btn-success position-relative" style="width: 50px; height: 50px;padding: 0;" >
+                <a href="/pages/cart.html"><i class="fa-solid fa-cart-shopping"></i>
+                <span id="cart-amount" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-weight: 100;">
+                  0
+                  <span class="visually-hidden">unread messages</span>
+                </span></a>
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+
+   
+
+
+    <main>
+      <section class="menup">
+        <div class="wrapper">
+          <div class="menuu">
+            <div class="mensh">
+              <h1 class="lang">MENU RESTAURANT</h1>
+              <p>
+               <a href="/pages/index.html"  class="lang"> Home Page</a> <i class="fa-solid fa-chevron-right"></i>
+                <span class="lang">Menu Restaurant</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="pods">
+        <div class="wrapper">
+          <div class="dishes">
+            <h1 class="lang">POPULAR DISHES</h1>
+            
+            <div class="container">
+              <button class="bps active lang" id="burger">
+                <i class="fa-solid fa-burger"></i> BURGER
+              </button>
+              <button class="bps  lang" id="pizza">
+                <i class="fa-solid fa-pizza-slice" ></i> PIZZA
+              </button>
+              <button class="bps lang" id="sushi"><i class="fa-solid fa-fish"></i> SUSHI</button>
+              <button class="bps lang" id="satat">
+                <i class="fa-solid fa-plate-wheat"></i> SALATS
+              </button>
+              <button class="bps lang" id="burrito">
+                <i class="fa-solid fa-hotdog"></i> BURRITO
+              </button>
+              <button class="bps lang" id="fries">
+                <i class="fa-solid fa-wheat-awn"></i> FRIES
+              </button>
+              <button class="bps lang" id="beverages">
+                <i class="fa-solid fa-mug-hot"></i> BEVERAGES
+              </button>
+              <div class="con mt-5" id="mac">
+                <ul class="row g-3" id="menum"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="expl">
+        <div class="wrapper">
+          <div class="exp-left">
+            <h4 class="lang">EXPLORE THE NEW TASTE</h4>
+            <h1 class="lang">
+              WE LOVE TO <br />
+              SURPRISE YOU
+            </h1>
+          </div>
+          <div class="exp-right">
+            <div class="daire">
+              <img
+                class="img-e"
+                src="https://demo2.wpopal.com/fazfood/wp-content/uploads/2023/10/Vector-2.png"
+                alt=""
+              />
+              <img
+                class="img-ex"
+                src="https://demo2.wpopal.com/fazfood/wp-content/uploads/2023/10/bicon1.png"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="trip">
+        <div class="meny">
+          <div class="img-menu">
+            <!-- <img src="https://demo2.wpopal.com/fazfood/wp-content/uploads/2023/10/menu_img1.jpg" alt=""> -->
+          </div>
+          <div class="mmenu">
+            <h5 class="lang">
+              TRIPLE CHEESEBURGER<span
+                class="text lang"
+                style="font-size: 20px; font-weight: 200"
+              >
+                ............................................................................ </span
+              ><span style="color: rgb(167, 32, 32)">$39.00</span>
+            </h5>
+            <p class="text lang">Elementum tempus egestas</p>
+            <h5 class="lang">
+              THE DESSERT FOR TWO<span
+                class="text lang"
+                style="font-size: 20px; font-weight: 200"
+              >
+                ............................................................................. </span
+              ><span style="color: rgb(167, 32, 32)">$49.00</span>
+            </h5>
+            <p class="text lang">Elementum tempus egestas</p>
+            <h5 class="lang">
+              SEAFOOD EXTRA MEAL<span
+                class="text"
+                style="font-size: 20px; font-weight: 200"
+              >
+                ................................................................................ </span
+              ><span style="color: rgb(167, 32, 32)">$59.00</span>
+            </h5>
+            <p class="text lang">Elementum tempus egestas</p>
+            <h5 class="lang">
+              PIZZA QUATTRO STAGIONI<span
+                class="text"
+                style="font-size: 20px; font-weight: 200"
+              >
+                ........................................................................ </span
+              ><span style="color: rgb(167, 32, 32)">$29.00</span>
+            </h5>
+            <p class="text lang" >Elementum tempus egestas</p>
+            <h5 class="lang">
+              2X BREAKFAST COMBO<span
+                class="text"
+                style="font-size: 20px; font-weight: 200"
+              >
+                ................................................................................ </span
+              ><span style="color: rgb(167, 32, 32)">$79.00</span>
+            </h5>
+            <p class="text lang">Elementum tempus egestas</p>
+          </div>
+        </div>
+      </section>
+      <section class="qof">
+        <div class="wrapper">
+          <div class="qual">
+            <i class="fa-solid fa-burger"></i>
+            <h4  class="lang">QUALITY FOODS</h4>
+            <p class="text lang">
+              Lorem ipsum dolor sit amet, consectetur <br> adipisicing elit, sed do
+              eiusmod tempor incididunt <br> ut labore et dolore magna aliqua.
+            </p>
+          </div>
+          <div class="orig">
+            <i class="fa-solid fa-pizza-slice"></i>
+            <h4 class="lang">ORIGINAL RECIPES</h4>
+            <p class="text lang">
+              Lorem ipsum dolor sit amet, consectetur <br> adipisicing elit, sed do
+              eiusmod tempor incididunt <br> ut labore et dolore magna aliqua.
+            </p>
+          </div>
+          <div class="fastd">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h4 class="lang">FAST DELIVERY</h4>
+            <p class="text lang">
+              Lorem ipsum dolor sit amet, consectetur <br> adipisicing elit, sed do
+              eiusmod tempor incididunt <br> ut labore et dolore magna aliqua.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="super">
+        <div class="wrapper">
+          <div class="deliv">
+            <img
+              class="img-de"
+              src="https://demo2.wpopal.com/fazfood/wp-content/uploads/2023/10/menu-img2.png"
+              alt=""
+            />
+            <div class="minp">
+              <h1 class="lang">
+                SUPER <br />
+                DELICIOUS
+              </h1>
+              <h4 class="lang">CALL US NOW:</h4>
+              <h2>1-800-555-333</h2>
+              <a href="/pages/shop.html"><button class="lang btn btn-outline-danger">
+                ORDER NOW <i class="fa-solid fa-arrow-right"></i>
+              </button></a>
+            </div>
+          </div>
+          <div class="delive">
+            <img
+              class="img-dee"
+              src="https://demo2.wpopal.com/fazfood/wp-content/uploads/2023/10/menu-img3.png"
+              alt=""
+            />
+            <div class="mins">
+              <h1 class="lang">
+                30 MINUTES <br />
+                DELIVERY!
+              </h1>
+              <p class="lang">
+                If you’re having a meeting, working late <br />
+                at night and need an extra push.
+              </p>
+              <a href="/pages/shop.html"><button class="lang btn btn-outline-danger">
+                MAKE AN ORDER <i class="fa-solid fa-arrow-right"></i>
+              </button></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="follow">
+        <div class="wrapper">
+          <div class="subs">
+            <p class="lang">SUBSCRIBE - FOLLOW - NEWSLETTER</p>
+          </div>
+        </div>
+      </section>
+      <section class="join">
+        <div class="wrapper">
+          <div class="j-for">
+            <h1  class="lang">JOIN FOR HOT OFFERS</h1>
+            <p class="lang text">
+              If we go all out… We do it well! Subscribe to the newsletter
+              <br />
+              to get the most exclusive promos.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="inptt">
+        <div class="wrapper">
+          <div class="inp-img"></div>
+          <div class="inputt">
+            <input type="email" placeholder=" Email address" />
+            <!-- <div>
+              <input type="checkbox" />
+              <p>By signing up you agree to our Privacy Policy</p>
+            </div> -->
+          </div>
+          <div class="inp-btn">
+            <button class="lang btn btn-success">
+              SUBSCRIBE <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+          <div class="inp-imgg"></div>
+        </div>
+      </section>
+
+      <div class="foot">
+        <footer
+          style="width: 85%; margin: 0 7%"
+          class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-2"
+        >
+          <div class="col mb-3">
+            <a
+              href="/"
+              class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none"
+            >
+              <img
+                src="https://demo2.wpopal.com/fazfood/wp-content/uploads/2023/10/logo.svg"
+                alt=""
+              />
+            </a>
+            <p class="text ">
+              2972 Westheimer Rd. Santa Ana, Illinois 85486
+            </p>
+            <p class="text">support@example.com</p>
+            <p class="text">
+              <span style="color: rgb(167, 32, 32)">+(084) 456-0789</span>
+            </p>
+          </div>
+
+          <div class="col mb-3">
+            <h5 class="lang">PRODUCTS</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text lang">BURGER</a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text lang"
+                  >KING DELIGHT PRODUCTS</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text lang"
+                  >CRISPY FLAVORS</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text lang"
+                  >BREAKFAST PRODUCTS</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col mb-3">
+            <h5 class="nnn">--------</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text"></a>
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text lang"
+                  >KIDS MENU</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text lang"
+                  >DESSERTS</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text lang"
+                  >BEVERAGES</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a href="#" class="nav-link p-0 text lang">SAUCES</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col mb-3">
+            <h5 class=" lang">QUICK LINKS</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2">
+                <a
+                  href="/pages/index.html"
+                  class="nav-link p-0 text lang"
+                  >HOME</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a
+                  href="/pages/menu.html"
+                  class="nav-link p-0 text lang"
+                  >MENU</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a href="/pages/about.html" class="nav-link lang p-0 text"
+                  >ABOUT US</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a
+                  href="/pages/contact.html"
+                  class="nav-link p-0 text lang"
+                  >CONTACTS</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div
+            id="icon"
+            class="hour col mb-3"
+          >
+            <h5 class=" lang">OPENING HOURS</h5>
+            <p class="text  lang">
+              Monday-Friday:
+              <span style="color: rgb(167, 32, 32)">8am-4pm</span>
+            </p>
+            <p class="text lang">
+              Saturday: <span style="color: rgb(167, 32, 32)">8am-12am</span>
+            </p>
+            <div class="icons">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-pinterest"></i>
+            </div>
+          </div>
+        </footer>
+        <hr />
+        <div class="copy text">
+          <p class=" lang" >
+            Copyright © 2023
+            <span style="color: rgb(167, 32, 32)">Fazfood</span>. All rights
+            reserved
+          </p>
+        </div>
+      </div>
+    </main>
+    <script src="../bootstrap-5.3.2-dist/bootstrap-5.3.2-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+    <script src="../js/menu.js"></script></div>
+  </body>
+</html>
